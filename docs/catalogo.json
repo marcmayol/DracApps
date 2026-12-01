@@ -1,7 +1,7 @@
 {
   "version": 1,
   "titulo": "DracApps",
-  "generado": "2026-12-01T12:49:04Z",
+  "generado": "2026-12-01T14:11:53Z",
   "apps": [
     {
       "id": "com.lunalign",
@@ -158,13 +158,13 @@
       "nombre": "Kumi Tasks",
       "descripcion": "Las tareas y PRs de Kumi: avisos, aprobaciones y tareas nuevas.",
       "iconoUrl": "https://marcmayol.com/DracApps/iconos/com.marcmayol.kumitasks.png",
-      "versionCode": 2,
-      "versionName": "0.1.1",
-      "apkUrl": "https://github.com/marcmayol/kumi-tasks-releases/releases/download/v0.1.1/kumi-tasks-v0.1.1.apk",
-      "sha256": "04dea9b056d6d46576971673240b6cc64ee8ad3c64038887ae212d28173fcc2a",
+      "versionCode": 3,
+      "versionName": "0.2.0",
+      "apkUrl": "https://github.com/marcmayol/kumi-tasks-releases/releases/download/v0.2.0/kumi-tasks-v0.2.0.apk",
+      "sha256": "3b93b4600f40918134f1d45a8935f6f7b3b036d46271fba12be75c0b3a4f8d04",
       "firmaSha256": "c1e458bdf26c61d7ff49c8130f95a8c5667d8dbf0bdac547b7a72aa61afd3606",
-      "tamanoBytes": 21588603,
-      "notas": "Si el flujo de n8n falla, la app lo muestra como error en vez de dejar la lista vacía.",
+      "tamanoBytes": 21621371,
+      "notas": "Ver los cambios de una PR: si Kumi manda el diff, la app lo muestra por ficheros con las líneas añadidas y quitadas en color.",
       "canal": null,
       "minSdk": null
     },
