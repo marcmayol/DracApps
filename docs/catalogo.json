@@ -1,7 +1,7 @@
 {
   "version": 1,
   "titulo": "DracApps",
-  "generado": "2026-12-01T12:26:16Z",
+  "generado": "2026-12-01T12:49:04Z",
   "apps": [
     {
       "id": "com.lunalign",
@@ -158,13 +158,13 @@
       "nombre": "Kumi Tasks",
       "descripcion": "Las tareas y PRs de Kumi: avisos, aprobaciones y tareas nuevas.",
       "iconoUrl": "https://marcmayol.com/DracApps/iconos/com.marcmayol.kumitasks.png",
-      "versionCode": 1,
-      "versionName": "0.1.0",
-      "apkUrl": "https://github.com/marcmayol/kumi-tasks-releases/releases/download/v0.1.0/kumi-tasks-v0.1.0.apk",
-      "sha256": "fde8609ee1fe87562e5da68b0519639a7a1217c9de3205abf548ee489da3a6de",
+      "versionCode": 2,
+      "versionName": "0.1.1",
+      "apkUrl": "https://github.com/marcmayol/kumi-tasks-releases/releases/download/v0.1.1/kumi-tasks-v0.1.1.apk",
+      "sha256": "04dea9b056d6d46576971673240b6cc64ee8ad3c64038887ae212d28173fcc2a",
       "firmaSha256": "c1e458bdf26c61d7ff49c8130f95a8c5667d8dbf0bdac547b7a72aa61afd3606",
-      "tamanoBytes": 21588599,
-      "notas": "Primera versión: avisos de Kumi (PR, preguntas y tareas terminadas) con Aprobar, Rechazar y Pedir cambios, y alta de tareas.",
+      "tamanoBytes": 21588603,
+      "notas": "Si el flujo de n8n falla, la app lo muestra como error en vez de dejar la lista vacía.",
       "canal": null,
       "minSdk": null
     },
