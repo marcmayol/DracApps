@@ -1,7 +1,7 @@
 {
   "version": 1,
   "titulo": "DracApps",
-  "generado": "2026-12-02T11:01:42Z",
+  "generado": "2026-12-02T11:44:51Z",
   "apps": [
     {
       "id": "com.lunalign",
@@ -225,6 +225,21 @@
       "firmaSha256": "23eec5c8665f099b2a0ce4d86b596a35aec96d37ba01305e4ed5c719b406e40f",
       "tamanoBytes": 1048812,
       "notas": "Primera versión: velocidad con el GPS del móvil, sin internet. Esfera analógica o digital, en km/h, mph, m/s o nudos, con máxima, media, distancia y tiempo en marcha.",
+      "canal": null,
+      "minSdk": null
+    },
+    {
+      "id": "com.marcmayol.vr180",
+      "nombre": "VR180",
+      "descripcion": "Vídeos VR180, 360 y de cine en tu visor Cardboard.",
+      "iconoUrl": "https://marcmayol.com/DracApps/iconos/com.marcmayol.vr180.png",
+      "versionCode": 1,
+      "versionName": "0.1.0",
+      "apkUrl": "https://github.com/marcmayol/vr180-releases/releases/download/v0.1.0/vr180-v0.1.0.apk",
+      "sha256": "911e4f6a16029cb4cec455345bceaf0f395459de1ac98dd1d981bdbf1d85d2b0",
+      "firmaSha256": "a7c3c1aa642118aa66626e2a3439ad856a945ed66ee51b17949cd0db5645cbc7",
+      "tamanoBytes": 1745680,
+      "notas": "Primera versión: explorador, reproducción VR180, 360 y cine, manejo con botón o mirada, ajustes de visión y QR del visor.",
       "canal": null,
       "minSdk": null
     }
