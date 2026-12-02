@@ -1,7 +1,7 @@
 {
   "version": 1,
   "titulo": "DracApps",
-  "generado": "2026-12-02T11:44:51Z",
+  "generado": "2026-12-02T12:09:06Z",
   "apps": [
     {
       "id": "com.lunalign",
@@ -233,13 +233,13 @@
       "nombre": "VR180",
       "descripcion": "Vídeos VR180, 360 y de cine en tu visor Cardboard.",
       "iconoUrl": "https://marcmayol.com/DracApps/iconos/com.marcmayol.vr180.png",
-      "versionCode": 1,
-      "versionName": "0.1.0",
-      "apkUrl": "https://github.com/marcmayol/vr180-releases/releases/download/v0.1.0/vr180-v0.1.0.apk",
-      "sha256": "911e4f6a16029cb4cec455345bceaf0f395459de1ac98dd1d981bdbf1d85d2b0",
+      "versionCode": 2,
+      "versionName": "0.2.0",
+      "apkUrl": "https://github.com/marcmayol/vr180-releases/releases/download/v0.2.0/vr180-v0.2.0.apk",
+      "sha256": "db65b843d4528362bb9e93150f1cf7542f3d4408e199fcc38cd5788ee2bd05ab",
       "firmaSha256": "a7c3c1aa642118aa66626e2a3439ad856a945ed66ee51b17949cd0db5645cbc7",
-      "tamanoBytes": 1745680,
-      "notas": "Primera versión: explorador, reproducción VR180, 360 y cine, manejo con botón o mirada, ajustes de visión y QR del visor.",
+      "tamanoBytes": 1922454,
+      "notas": "Carpetas de la biblioteca desde el engranaje de la pantalla: añadir, quitar, ver las ocultas o volver a Movies/VR180. Engranaje de Ajustes también en el explorador y en los controles del vídeo.",
       "canal": null,
       "minSdk": null
     }
