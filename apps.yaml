@@ -82,6 +82,12 @@ apps:
     nombre: "Kumi Tasks"
     descripcion: "Las tareas y PRs de Kumi: avisos, aprobaciones y tareas nuevas."
 
+  # Reproductor de vídeos VR180, 360 y de cine para visores Cardboard. El código es
+  # privado: aquí va el repo de releases.
+  - repo: marcmayol/vr180-releases
+    nombre: "VR180"
+    descripcion: "Vídeos VR180, 360 y de cine en tu visor Cardboard."
+
 # ---------------------------------------------------------------------------
 # Campos opcionales por app, todos con valores por defecto sensatos:
 #
