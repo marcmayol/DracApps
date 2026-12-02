@@ -1,7 +1,7 @@
 {
   "version": 1,
   "titulo": "DracApps",
-  "generado": "2026-12-01T14:11:53Z",
+  "generado": "2026-12-02T10:57:26Z",
   "apps": [
     {
       "id": "com.lunalign",
@@ -203,13 +203,13 @@
       "nombre": "Tokimichi",
       "descripcion": "Guarda lo que vives en viajes, escapadas y eventos, día a día.",
       "iconoUrl": "https://marcmayol.com/DracApps/iconos/com.marcmayol.tokimichi.png",
-      "versionCode": 50,
-      "versionName": "0.25.0",
-      "apkUrl": "https://github.com/marcmayol/tokimichi-releases/releases/download/v0.25.0/tokimichi-v0.25.0.apk",
-      "sha256": "fa02ddab9079943b1a609e6461f2bf510c665f3efb59164150ca634c5bc95642",
+      "versionCode": 51,
+      "versionName": "0.26.0",
+      "apkUrl": "https://github.com/marcmayol/tokimichi-releases/releases/download/v0.26.0/tokimichi-v0.26.0.apk",
+      "sha256": "78c232c16e4a9ca01ca5037f0ea9c2380927f6d59f260014986fe287fffae7fc",
       "firmaSha256": "470d2391543032447647c21ca3eed3ec939ec81f19646ec1651c546c95131eaf",
-      "tamanoBytes": 14820738,
-      "notas": "Bajo el último momento del día, «Añadir más a este momento» abre su editor directamente en los botones de foto, galería, vídeo y voz. Una raya fina separa los momentos de los botones del día.",
+      "tamanoBytes": 14837122,
+      "notas": "Inicio tiene ahora la grulla, «Tokimichi» y el eslogan arriba, y un recuerdo de un día pasado con su foto, que cambia cada día. Al pulsarlo se abre la experiencia.",
       "canal": null,
       "minSdk": null
     },
