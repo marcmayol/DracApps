@@ -1,7 +1,7 @@
 {
   "version": 1,
   "titulo": "DracApps",
-  "generado": "2026-12-02T10:57:26Z",
+  "generado": "2026-12-02T11:01:42Z",
   "apps": [
     {
       "id": "com.lunalign",
@@ -203,13 +203,13 @@
       "nombre": "Tokimichi",
       "descripcion": "Guarda lo que vives en viajes, escapadas y eventos, día a día.",
       "iconoUrl": "https://marcmayol.com/DracApps/iconos/com.marcmayol.tokimichi.png",
-      "versionCode": 51,
-      "versionName": "0.26.0",
-      "apkUrl": "https://github.com/marcmayol/tokimichi-releases/releases/download/v0.26.0/tokimichi-v0.26.0.apk",
-      "sha256": "78c232c16e4a9ca01ca5037f0ea9c2380927f6d59f260014986fe287fffae7fc",
+      "versionCode": 52,
+      "versionName": "0.27.0",
+      "apkUrl": "https://github.com/marcmayol/tokimichi-releases/releases/download/v0.27.0/tokimichi-v0.27.0.apk",
+      "sha256": "f59a0b0fda3b7a5ac0ffc83c1fb55075f51ad3e4a8e03123925a7f6eb19b95af",
       "firmaSha256": "470d2391543032447647c21ca3eed3ec939ec81f19646ec1651c546c95131eaf",
       "tamanoBytes": 14837122,
-      "notas": "Inicio tiene ahora la grulla, «Tokimichi» y el eslogan arriba, y un recuerdo de un día pasado con su foto, que cambia cada día. Al pulsarlo se abre la experiencia.",
+      "notas": "Abajo del todo en Inicio se ve la versión de Tokimichi que llevas.",
       "canal": null,
       "minSdk": null
     },
